@@ -247,7 +247,7 @@ If you use this code in your research, please cite our IEEE Smart IoT 2025 paper
 ```bibtex
 @inproceedings{timilsina2025hierarchical,
   title={A Novel Hierarchical Integration Method for Efficient Model Merging in Medical LLMs},
-  author={Timilsina, Prakrit and Nepal, Anuj and Kadel, Rajan and Doss, Robin},
+  author={Timilsina Prakrit and Nepal Anuj and Kadel Rajan and Doss Robin},
   booktitle={IEEE International Conference on Smart Internet of Things (SmartIoT)},
   year={2025},
   organization={IEEE}
