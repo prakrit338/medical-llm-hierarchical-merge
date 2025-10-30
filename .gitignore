@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+.venv*/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Models and data (do NOT commit)
+models/
+merged_models*/
+merged_models_v*/
+merged*/
+weights/
+checkpoints/
+*.bin
+*.safetensors
+*.pt
+
+# Evaluation outputs
+results/
+results*/
+eval_results*/
+logs/
+*.log
+
+# Misc
+*.tmp
+*.cache/

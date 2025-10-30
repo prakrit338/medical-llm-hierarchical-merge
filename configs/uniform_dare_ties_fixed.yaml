@@ -1,0 +1,11 @@
+models:
+  - model: /path/to/models/BioMistral_BioMistral-7B
+    parameters: {weight: 1.0}
+  - model: /path/to/models/TachyHealthResearch_Mistral-7B-Instruct-v0.1-Medical-Finetune
+    parameters: {weight: 1.0}
+base_model: /path/to/models/mistralai_Mistral-7B-Instruct-v0.1
+merge_method: dare_ties
+parameters:
+  density: 0.6
+dtype: bfloat16
+tokenizer: {source: base, source_path: /path/to/models/mistralai_Mistral-7B-Instruct-v0.1}

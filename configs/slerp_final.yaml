@@ -1,0 +1,9 @@
+models:
+  - model: /path/to/models/BioMistral_BioMistral-7B
+  - model: /path/to/models/TachyHealthResearch_Mistral-7B-Instruct-v0.1-Medical-Finetune
+merge_method: slerp
+base_model: /path/to/models/mistralai_Mistral-7B-Instruct-v0.1
+parameters:
+  t: 0.5
+dtype: bfloat16
+tokenizer: {source: base, source_path: /path/to/models/mistralai_Mistral-7B-Instruct-v0.1}

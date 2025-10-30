@@ -1,0 +1,16 @@
+# Core libraries
+transformers>=4.38
+accelerate
+bitsandbytes
+scipy
+numpy
+pandas
+datasets
+huggingface_hub
+
+# Merge & evaluation
+git+https://github.com/arcee-ai/mergekit.git
+lm-eval>=0.4.1
+
+# Torch (install a version appropriate for your system separately if needed)
+# torch
