@@ -1,6 +1,6 @@
 # A Novel Hierarchical Integration Method for Efficient Model Merging in Medical LLMs
 
-[![IEEE Smart IoT 2025](https://img.shields.io/badge/IEEE-Smart%20IoT%202025-blue)](https://ieeexplore.ieee.org/)
+[![IEEE Smart IoT 2025](https://img.shields.io/badge/IEEE-Smart%20IoT%202025-blue)]([https://ieeexplore.ieee.org/](https://ieee-smartiot.org/pdf/IEEE%20SmartIoT2025-Full%20Program.pdf))
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![HuggingFace](https://img.shields.io/badge/🤗-Models-yellow)](https://huggingface.co/Prakrit338)
